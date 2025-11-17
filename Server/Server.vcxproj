@@ -42,15 +42,15 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(ProjectDir)..\bin\Debug\</OutDir>
-    <IntDir>$(ProjectDir)obj\Debug\</IntDir>
+    <OutDir>$(ProjectDir)..\bin\Debug-x86_64\Server\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Debug-x86_64\Server\</IntDir>
     <TargetName>Server</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <OutDir>$(ProjectDir)..\bin\Release\</OutDir>
-    <IntDir>$(ProjectDir)obj\Release\</IntDir>
+    <OutDir>$(ProjectDir)..\bin\Release-x86_64\Server\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Release-x86_64\Server\</IntDir>
     <TargetName>Server</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>

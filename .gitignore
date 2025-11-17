@@ -1,17 +1,43 @@
-# Visual Studio temporary files, build results, and
-# user-specific files
+# Visual Studio temporary files and user-specific files
 .vs/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
 
-# Build results
+# Build output
 bin/
+bin-int/
 obj/
 Debug/
 Release/
+x64/
+x86/
 
-# Others
+# Generated files from premake or CMake
+Makefile
+CMakeFiles/
+CMakeCache.txt
+*.xcodeproj
+*.code-workspace
+
+# Logs
 *.log
 
+# External libraries / dependencies
+Client/External/Glad/Binaries*/
+Client/External/Glad/tlog/
+Client/External/GLFW/build/
+
+# ImGui / generated runtime files
+Client/imgui.ini
+
+# Ignore compiled libraries
+*.lib
+*.dll
+*.pdb
+*.obj

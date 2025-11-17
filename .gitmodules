@@ -1,0 +1,7 @@
+[submodule "Client/External/imgui"]
+	path = Client/External/imgui
+	url = https://github.com/JordanDia/imgui.git
+	branch = docking-fixed
+[submodule "Client/External/GLFW"]
+	path = Client/External/GLFW
+	url = https://github.com/JordanDia/glfw.git
